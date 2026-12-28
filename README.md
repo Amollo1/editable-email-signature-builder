@@ -23,6 +23,10 @@ The Editable Email Signature Builder helps individuals create a clean, consisten
 
 The interface includes a personal branding header with links to GitHub, a portfolio website, and LinkedIn. The generated email signature uses a compact, table-based layout with inline styles to improve compatibility with common email clients.
 
+## Generated Email Signature Preview
+
+![Generated Email Signature](screenshots/generated-signature-preview.png)
+
 ## Features
 
 - **Live preview:** The signature updates as the form fields are edited.
