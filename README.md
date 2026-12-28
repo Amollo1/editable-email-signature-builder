@@ -2,6 +2,10 @@
 
 A responsive, browser-based tool for creating professional email signatures with editable contact information, a profile photo or company logo, and clickable professional links.
 
+## Application Preview
+
+![Editable Email Signature Builder](screenshots/application-preview.png)
+
 Built with **HTML5, CSS3, and vanilla JavaScript**, the application runs entirely in the browser and does not require a framework, backend, database, or build process.
 
 <p align="center">
