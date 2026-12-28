@@ -8,6 +8,10 @@ A responsive, browser-based tool for creating professional email signatures with
 
 Built with **HTML5, CSS3, and vanilla JavaScript**, the application runs entirely in the browser and does not require a framework, backend, database, or build process.
 
+## Generated Email Signature Preview
+
+![Generated Email Signature](screenshots/generated-signature-preview.png)
+
 <p align="center">
   <strong>Created by <a href="https://github.com/Amollo1">Benard Onyango Omoga</a></strong><br>
   <a href="https://amollo1.github.io/">Portfolio</a> ·
@@ -22,10 +26,6 @@ Built with **HTML5, CSS3, and vanilla JavaScript**, the application runs entirel
 The Editable Email Signature Builder helps individuals create a clean, consistent email signature without manually writing HTML. Users can enter their details, add a photo or company logo, preview the result as they work, and copy or export the generated signature.
 
 The interface includes a personal branding header with links to GitHub, a portfolio website, and LinkedIn. The generated email signature uses a compact, table-based layout with inline styles to improve compatibility with common email clients.
-
-## Generated Email Signature Preview
-
-![Generated Email Signature](screenshots/generated-signature-preview.png)
 
 ## Features
 
